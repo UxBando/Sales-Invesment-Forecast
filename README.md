@@ -17,4 +17,4 @@ Microsoft Ecel (VBA)
 3. Apakah tim operasional dapat mencapai target yang ditentukan berdasarkan lokasi dan perhitungan tersebut
 
 ## File
-Estimator Kemitraan_Revisi 18 (Besi)
+Sales_forecast.xlsx
